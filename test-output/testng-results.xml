@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="0" failed="1" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-12-09T20:29:07 IST" name="Default suite" finished-at="2026-12-09T20:29:52 IST" duration-ms="44929">
+    <groups>
+    </groups>
+    <test started-at="2026-12-09T20:29:07 IST" name="Default test" finished-at="2026-12-09T20:29:52 IST" duration-ms="44929">
+      <class name="com.Mobile.Tests.LoginCheckoutTest">
+        <test-method is-config="true" signature="startAppiumServer()[pri:0, instance:com.Mobile.Tests.LoginCheckoutTest@3754a4bf]" started-at="2026-12-09T20:29:07 IST" name="startAppiumServer" finished-at="2026-12-09T20:29:12 IST" duration-ms="4872" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startAppiumServer -->
+        <test-method is-config="true" signature="launchApplication()[pri:0, instance:com.Mobile.Tests.LoginCheckoutTest@3754a4bf]" started-at="2026-12-09T20:29:12 IST" name="launchApplication" finished-at="2026-12-09T20:29:30 IST" duration-ms="17453" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApplication -->
+        <test-method signature="verifySuccessfulCheckout()[pri:0, instance:com.Mobile.Tests.LoginCheckoutTest@3754a4bf]" started-at="2026-12-09T20:29:30 IST" name="verifySuccessfulCheckout" finished-at="2026-12-09T20:29:51 IST" duration-ms="21487" status="FAIL">
+          <exception class="org.openqa.selenium.TimeoutException">
+            <message>
+              <![CDATA[Expected condition failed: waiting for element to be clickable: By.id: test-ADD TO CART (tried for 20 second(s) with 500 milliseconds interval)
+Build info: version: '4.13.0', revision: 'ba948ece5b*'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.10'
+Driver info: io.appium.java_client.android.AndroidDriver
+Capabilities {appium:appActivity: com.saucelabs.mydemoapp.and..., appium:appPackage: com.saucelabs.mydemoapp.and..., appium:automationName: UiAutomator2, appium:databaseEnabled: false, appium:desired: {appActivity: com.saucelabs.mydemoapp.and..., appPackage: com.saucelabs.mydemoapp.and..., automationName: UiAutomator2, deviceName: a3595e66, noReset: true, platformName: ANDROID}, appium:deviceApiLevel: 36, appium:deviceManufacturer: realme, appium:deviceModel: RMX5051, appium:deviceName: a3595e66, appium:deviceScreenDensity: 480, appium:deviceScreenSize: 1080x2377, appium:deviceUDID: a3595e66, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:noReset: true, appium:pixelRatio: 3, appium:platformVersion: 16, appium:statBarHeight: 120, appium:takesScreenshot: true, appium:viewportRect: {height: 2257, left: 0, top: 120, width: 1080}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
+Session ID: cd787e88-2a4d-49bb-89ad-5eb471e832e3]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: By.id: test-ADD TO CART (tried for 20 second(s) with 500 milliseconds interval)
+Build info: version: '4.13.0', revision: 'ba948ece5b*'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.10'
+Driver info: io.appium.java_client.android.AndroidDriver
+Capabilities {appium:appActivity: com.saucelabs.mydemoapp.and..., appium:appPackage: com.saucelabs.mydemoapp.and..., appium:automationName: UiAutomator2, appium:databaseEnabled: false, appium:desired: {appActivity: com.saucelabs.mydemoapp.and..., appPackage: com.saucelabs.mydemoapp.and..., automationName: UiAutomator2, deviceName: a3595e66, noReset: true, platformName: ANDROID}, appium:deviceApiLevel: 36, appium:deviceManufacturer: realme, appium:deviceModel: RMX5051, appium:deviceName: a3595e66, appium:deviceScreenDensity: 480, appium:deviceScreenSize: 1080x2377, appium:deviceUDID: a3595e66, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:noReset: true, appium:pixelRatio: 3, appium:platformVersion: 16, appium:statBarHeight: 120, appium:takesScreenshot: true, appium:viewportRect: {height: 2257, left: 0, top: 120, width: 1080}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
+Session ID: cd787e88-2a4d-49bb-89ad-5eb471e832e3
+at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:230)
+at com.Mobile.Utilities.WaitUtils.clickable(WaitUtils.java:28)
+at com.Mobile.Utilities.WaitUtils.click(WaitUtils.java:41)
+at com.Mobile.Pages.ProductsPage.addProductToCart(ProductsPage.java:33)
+at com.Mobile.Tests.LoginCheckoutTest.verifySuccessfulCheckout(LoginCheckoutTest.java:25)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+at org.testng.internal.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:133)
+at org.testng.internal.TestInvoker.invokeMethod(TestInvoker.java:598)
+at org.testng.internal.TestInvoker.invokeTestMethod(TestInvoker.java:173)
+at org.testng.internal.MethodRunner.runInSequence(MethodRunner.java:46)
+at org.testng.internal.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:824)
+at org.testng.internal.TestInvoker.invokeTestMethods(TestInvoker.java:146)
+at org.testng.internal.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:146)
+at org.testng.internal.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+at org.testng.TestRunner.privateRun(TestRunner.java:794)
+at org.testng.TestRunner.run(TestRunner.java:596)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:377)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:371)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:332)
+at org.testng.SuiteRunner.run(SuiteRunner.java:276)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:53)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:96)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1212)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1134)
+at org.testng.TestNG.runSuites(TestNG.java:1063)
+at org.testng.TestNG.run(TestNG.java:1031)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.TimeoutException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifySuccessfulCheckout -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.Mobile.Tests.LoginCheckoutTest@3754a4bf]" started-at="2026-12-09T20:29:51 IST" name="tearDown" finished-at="2026-12-09T20:29:52 IST" duration-ms="1026" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=verifySuccessfulCheckout status=FAILURE method=LoginCheckoutTest.verifySuccessfulCheckout()[pri:0, instance:com.Mobile.Tests.LoginCheckoutTest@3754a4bf] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="stopAppiumServer()[pri:0, instance:com.Mobile.Tests.LoginCheckoutTest@3754a4bf]" started-at="2026-12-09T20:29:52 IST" name="stopAppiumServer" finished-at="2026-12-09T20:29:52 IST" duration-ms="58" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- stopAppiumServer -->
+      </class> <!-- com.Mobile.Tests.LoginCheckoutTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
